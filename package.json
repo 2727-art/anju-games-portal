@@ -1,0 +1,14 @@
+{
+  "name": "anju-games-portal",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Static browser game portal for ANJU GAMES.",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "check": "node --check public/script.js"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  }
+}

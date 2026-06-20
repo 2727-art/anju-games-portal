@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#05070b">
+    <title>ANJU GAMES | Browser Game Portal</title>
+    <meta name="description" content="ANJU GAMESは、個人制作のブラウザゲームを公開するゲームポータルです。MIRAGE LABYRINTHをPC・スマートフォンからプレイできます。">
+    <link rel="canonical" href="https://portal.anjugames.workers.dev/">
+    <meta property="og:title" content="ANJU GAMES | Browser Game Portal">
+    <meta property="og:description" content="ANJU GAMESは、個人制作のブラウザゲームを公開するゲームポータルです。MIRAGE LABYRINTHをPC・スマートフォンからプレイできます。">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://portal.anjugames.workers.dev/">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="ANJU GAMES | Browser Game Portal">
+    <meta name="twitter:description" content="ANJU GAMESは、個人制作のブラウザゲームを公開するゲームポータルです。MIRAGE LABYRINTHをPC・スマートフォンからプレイできます。">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="/style.css">
+    <script src="/script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">メインコンテンツへ移動</a>
+
+    <header class="site-header">
+      <div class="site-header__inner">
+        <a class="brand" href="/" aria-label="ANJU GAMES トップページ">
+          <span class="brand__mark" aria-hidden="true">AG</span>
+          <span class="brand__name">ANJU GAMES</span>
+        </a>
+        <nav class="site-nav" aria-label="主要ナビゲーション">
+          <a href="#games">GAMES</a>
+          <a href="#about">ABOUT</a>
+          <a href="https://github.com/2727-art/anju-games-portal">GitHub</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero__inner">
+          <div class="hero__content">
+            <p class="section-kicker">BROWSER GAME PORTAL</p>
+            <h1 id="hero-title">ANJU GAMES</h1>
+            <p class="hero__lead">ブラウザで遊べる、<br class="mobile-break">個人制作ゲームポータル。</p>
+            <p class="hero__copy">制作したゲームを、この場所から世界へ。<br>PC・スマートフォンのブラウザからプレイできます。</p>
+            <a class="button button--primary" href="#games">ゲームを見る</a>
+          </div>
+          <div class="hero-panel" aria-hidden="true">
+            <div class="portal-signal">
+              <span></span>
+              <span></span>
+              <span></span>
+            </div>
+            <div class="portal-frame">
+              <div class="portal-frame__grid"></div>
+              <div class="portal-frame__path portal-frame__path--one"></div>
+              <div class="portal-frame__path portal-frame__path--two"></div>
+              <div class="portal-frame__node portal-frame__node--start"></div>
+              <div class="portal-frame__node portal-frame__node--goal"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--games" id="games" aria-labelledby="games-title">
+        <div class="section__inner">
+          <div class="section-heading">
+            <p class="section-kicker">PLAYABLE TITLE</p>
+            <h2 id="games-title">GAMES</h2>
+          </div>
+
+          <article class="game-card" aria-labelledby="mirage-title">
+            <div class="game-card__visual" aria-hidden="true">
+              <div class="labyrinth">
+                <span class="labyrinth__line labyrinth__line--a"></span>
+                <span class="labyrinth__line labyrinth__line--b"></span>
+                <span class="labyrinth__line labyrinth__line--c"></span>
+                <span class="labyrinth__line labyrinth__line--d"></span>
+                <span class="labyrinth__core"></span>
+              </div>
+            </div>
+            <div class="game-card__content">
+              <div class="game-card__meta">
+                <span class="status-badge">PLAYABLE / 公開中</span>
+                <span>BROWSER GAME</span>
+              </div>
+              <h3 id="mirage-title">MIRAGE LABYRINTH</h3>
+              <p class="game-card__subtitle">ミラージュラビリンス</p>
+              <p class="game-card__description">深層探索型サバイバルゲーム</p>
+              <dl class="game-specs" aria-label="対応表示">
+                <div>
+                  <dt>対応表示</dt>
+                  <dd>PC / SMARTPHONE</dd>
+                </div>
+              </dl>
+              <a class="button button--game" href="https://miragelabyrinth.anjugames.workers.dev/">プレイする</a>
+            </div>
+          </article>
+
+          <p class="coming-soon">MORE GAMES COMING SOON</p>
+        </div>
+      </section>
+
+      <section class="section section--about" id="about" aria-labelledby="about-title">
+        <div class="section__inner section__inner--narrow">
+          <div class="section-heading">
+            <p class="section-kicker">ABOUT</p>
+            <h2 id="about-title">ANJU GAMES</h2>
+          </div>
+          <div class="about-panel">
+            <p>ANJU GAMESは、個人制作のブラウザゲームを公開するポータルです。</p>
+            <p>ゲームごとに独立したサイトを運営し、このポータルから各作品へ案内します。</p>
+            <p>今後も新しいゲームを追加していきます。</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="site-footer__inner">
+        <p class="site-footer__brand">ANJU GAMES</p>
+        <a href="https://github.com/2727-art/anju-games-portal">GitHub Repository</a>
+        <p>&copy; <span data-current-year>2026</span> ANJU GAMES</p>
+      </div>
+    </footer>
+  </body>
+</html>

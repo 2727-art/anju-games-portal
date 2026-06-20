@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title">
+  <title id="title">ANJU GAMES</title>
+  <rect width="64" height="64" rx="12" fill="#05070b"/>
+  <path d="M16 48 29 14h6l13 34h-8l-2.6-7.4H26.3L23.8 48H16Z" fill="#7df9ff"/>
+  <path d="M28.3 34h6.9L31.8 23.8 28.3 34Z" fill="#05070b"/>
+  <path d="M18 50h28" stroke="#2f8cff" stroke-width="3" stroke-linecap="round"/>
+  <path d="M44 18h6v6" fill="none" stroke="#f5b841" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
