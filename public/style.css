@@ -408,6 +408,10 @@ h3 {
   box-shadow: var(--shadow-panel);
 }
 
+.game-card + .game-card {
+  margin-top: 24px;
+}
+
 .game-card__visual {
   min-height: 340px;
   padding: clamp(18px, 4vw, 32px);
